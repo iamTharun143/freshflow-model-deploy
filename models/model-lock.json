@@ -1,0 +1,52 @@
+{
+  "run": "mobilenet_v3_large-condition-224",
+  "checkpoint": "winner.pt",
+  "threshold": 0.99,
+  "config": {
+    "architecture": "mobilenet_v3_large",
+    "size": 224,
+    "multitask": false,
+    "produce": [
+      "apple",
+      "banana",
+      "bell-pepper",
+      "bitter-gourd",
+      "carrot",
+      "cucumber",
+      "grape",
+      "grapes",
+      "guava",
+      "jujube",
+      "kaki",
+      "lime",
+      "mango",
+      "orange",
+      "papaya",
+      "peach",
+      "pear",
+      "pomegranate",
+      "potato",
+      "strawberry",
+      "tomato",
+      "watermelon"
+    ],
+    "manifest_sha256": "d29218290ba92056a83f20925cd205c88e43cee54cfabef91637fd9efb821596",
+    "batch": 24,
+    "epochs": 3,
+    "seed": 44,
+    "patience": 2,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "auxiliary_weight": 0.3,
+    "cpu_threads": 4,
+    "learning_rate": 0.0003
+  }
+}
